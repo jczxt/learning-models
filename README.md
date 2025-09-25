@@ -1,5 +1,5 @@
 # learning-models
-SVM, LR, RF, XGBoost
+This webpage contains four machine learning models: SVM, LR, RF, and XGBoost. 1-100 represents SVM, 101-200 represents LR, 201-300 represents RF, and 301-400 represents XGBoost.
 #SVM
 import numpy as np
 from numpy import random
